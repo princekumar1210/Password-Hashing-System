@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admin — Users</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header class="dash-header">
+      <img src="{{ url_for('static', filename='img/logo.svg') }}" class="logo" alt="Logo">
+      <h1>Admin — User List</h1>
+      <a href="{{ url_for('index') }}" class="btn btn-ghost">Home</a>
+    </header>
+    <main>
+      <table class="users">
+        <thead><tr><th>ID</th><th>Username</th><th>Salt</th><th>SHA-256 Hash</th></tr></thead>
+        <tbody>
+        {% for u in users %}
+          <tr>
+            <td>{{ u[0] }}</td>
+            <td>{{ u[1] }}</td>
+            <td><code>{{ u[2] }}</code></td>
+            <td><code>{{ u[3] }}</code></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="note">Note: Passwords are stored as salted SHA-256 hashes. This page is for demonstration only — remove in production.</p>
+    </main>
+  </div>
+</body>
+</html>

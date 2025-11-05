@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Password Hashing System</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" class="logo" alt="Logo">
+      <h1>Password Hashing & Verification</h1>
+      <p>Demonstration of storing and verifying passwords using SHA-256 with per-user salt.</p>
+      <div class="btns">
+        <a href="{{ url_for('register') }}" class="btn">Register</a>
+        <a href="{{ url_for('login') }}" class="btn btn-outline">Login</a>
+        <a href="{{ url_for('admin') }}" class="btn btn-ghost">Admin</a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section>
+      <h2>About</h2>
+      <p>This project shows how passwords should never be stored in plaintext. Each password receives a random per-user salt and is hashed using SHA-256 before storage.</p>
+    </section>
+  </main>
+  <footer class="container">
+    <p><p></p>
+ <code> </code>.</p>
+  </footer>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Password Hashing System</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="{{ url_for('static', filename='img/logo.svg') }}" class="logo" alt="Logo">
+      <h1>Password Hashing & Verification</h1>
+      <p>Demonstration of storing and verifying passwords using SHA-256 with per-user salt.</p>
+      <div class="btns">
+        <a href="{{ url_for('register') }}" class="btn">Register</a>
+        <a href="{{ url_for('login') }}" class="btn btn-outline">Login</a>
+        <a href="{{ url_for('admin') }}" class="btn btn-ghost">Admin</a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section>
+      <h2>About</h2>
+      <p>This project shows how passwords should never be stored in plaintext. Each password receives a random per-user salt and is hashed using SHA-256 before storage.</p>
+    </section>
+  </main>
+  <footer class="container">
+    <p><p></p>
+ <code> </code>.</p>
+  </footer>
+</body>
+</html>

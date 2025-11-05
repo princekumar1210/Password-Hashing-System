@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header class="dash-header">
+      <img src="{{ url_for('static', filename='img/logo.svg') }}" class="logo" alt="Logo">
+      <h1>Welcome, {{ username }}</h1>
+      <a href="{{ url_for('index') }}" class="btn btn-ghost">Home</a>
+    </header>
+    <main>
+      <p>You are logged in. This demo does not implement full sessions — it's a simple demonstration page.</p>
+    </main>
+  </div>
+</body>
+</html>

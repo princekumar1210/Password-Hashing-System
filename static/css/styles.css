@@ -1,0 +1,31 @@
+:root{
+  --accent:#5b6cff;
+  --muted:#6b7280;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:960px;margin:24px auto;padding:16px}
+.hero{background:linear-gradient(90deg, rgba(91,108,255,0.12), rgba(91,108,255,0.03));padding:48px 16px;border-radius:12px;text-align:center}
+.logo{width:72px;height:72px}
+h1{margin:12px 0;font-size:28px}
+p{color:var(--muted)}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;margin:6px}
+.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+.btn-ghost{background:transparent;color:var(--accent);text-decoration:underline}
+.auth{background:var(--card);padding:24px;border-radius:12px;max-width:420px;margin:40px auto}
+.auth h1{margin-top:0}
+.auth label{display:block;margin:10px 0}
+.auth input{width:100%;padding:8px;border-radius:8px;border:1px solid #e6e9ef}
+.actions{display:flex;gap:8px;align-items:center}
+.messages{list-style:none;padding:0}
+.msg{padding:8px;border-radius:6px;margin:6px 0}
+.msg.success{background:#e6f4ea;color:#064e3b}
+.msg.danger{background:#fdecea;color:#611a15}
+.msg.warning{background:#fff4e5;color:#78350f}
+.dash-header{display:flex;align-items:center;gap:16px}
+.users{width:100%;border-collapse:collapse}
+.users th,.users td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.note{font-size:13px;color:var(--muted)}
+footer{margin-top:24px;text-align:center;color:var(--muted)}
